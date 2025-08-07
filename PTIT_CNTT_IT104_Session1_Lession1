@@ -1,0 +1,5 @@
+for(let i=0;i<=5;i++){
+    console.log(i);
+}
+console.log("ben ngoai vong lap: i=",i);
+// gay loi ReferenceError , khi khai bao bien i bang tu khoa let trong vong lap for -> bien i chi co pham vi hoat dong trong vong lap neu roi vong lap su dung bien i se gay loi
